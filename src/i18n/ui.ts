@@ -170,7 +170,7 @@ const ui = {
     explBuild2:
       'Desenvolvimento em etapas: APIs e padronização de dados → protótipo de fluxo → integração da IA → ajustes com testes técnicos (maré vs Marinha/Surfguru/WorldTides, energia, vento, rotas e latência).',
     explBuild3:
-      'Protótipo publicado em explicasurfstella.com.br; documentado em artigo científico (formato SBC) e defesa na UNIJORGE com nota 10.',
+      'Protótipo publicado durante o TCC; documentado em artigo científico (formato SBC) e defesa na UNIJORGE com nota 10.',
     explEvalTitle: 'Avaliação com usuários e testes',
     explEval1:
       'Validação com o público-alvo (surfistas de Stella Maris): formulário enviado a quem se cadastrou na plataforma (out–nov), com escala Likert e perguntas abertas sobre clareza, utilidade e aderência — inclusive das explicações geradas por IA.',
@@ -329,7 +329,7 @@ const ui = {
     explBuild2:
       'Built in stages: APIs and data shaping → flow prototype → AI integration → technical tests (tide vs Navy/Surfguru/WorldTides, energy, wind, routes, and latency).',
     explBuild3:
-      'Prototype published at explicasurfstella.com.br; documented in an SBC-format scientific paper and UNIJORGE defense graded 10/10.',
+      'Prototype published during the thesis; documented in an SBC-format scientific paper and UNIJORGE defense graded 10/10.',
     explEvalTitle: 'User evaluation and tests',
     explEval1:
       'Validation with the target audience (Stella Maris surfers): a form sent to registered users (Oct–Nov) with Likert scales and open questions on clarity, usefulness, and fit — including AI explanations.',
