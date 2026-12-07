@@ -39,7 +39,7 @@ const ui = {
     heroRole: 'Desenvolvedor full-stack júnior',
     heroLocation: 'Salvador, BA · remoto ou presencial/híbrido',
     heroLead:
-      'Entrego produtos web de ponta a ponta: o Byla Financeiro em produção na academia, o ACDH Eventos — plataforma de ingressos com checkout online e check-in por QR — e o ExplicaSurf Stella, app live que usa IA para explicar o mar a surfistas (TCC nota 10). Stack principal React, Next.js, Node, Python/Flask e Supabase.',
+      'Entrego produtos web de ponta a ponta: o Byla Financeiro em produção na academia, o ACDH Eventos — plataforma de ingressos com checkout online e check-in por QR — e o ExplicaSurf Stella, app criado no TCC, que usa IA para explicar o mar a surfistas (TCC nota 10). Stack principal React, Next.js, Node, Python/Flask e Supabase.',
     heroCtaProjects: 'Ver projetos',
     heroCtaContact: 'Falar comigo',
     heroCtaCv: 'Baixar CV',
@@ -58,16 +58,16 @@ const ui = {
     expBullet5: 'Testes automatizados do backend com Node test runner + Supertest.',
     projectsTitle: 'Projetos',
     projectsLead:
-      'Três cases em destaque — produto em produção (Byla), plataforma de ingressos no ar (ACDH Eventos) e TCC publicado com app live (ExplicaSurf Stella). A evolução comercial multi-praia fica em segundo plano, ainda em desenvolvimento.',
+      'Três cases em destaque — produto em produção (Byla), plataforma de ingressos no ar (ACDH Eventos) e TCC publicado com protótipo (ExplicaSurf Stella). A evolução comercial multi-praia fica em segundo plano, ainda em desenvolvimento.',
     bylaBadge: 'Produção',
     bylaTitle: 'Byla Financeiro',
     bylaBlurb:
       'Painel full-stack que organiza finanças e operação de uma academia cultural: alunos, pagamentos, caixa e papéis claros entre gestão e secretaria.',
     bylaOutcome: 'Em uso por admin e secretaria no dia a dia da operação.',
-    explBadge: 'TCC · Nota 10 · Live',
+    explBadge: 'TCC · Nota 10',
     explTitle: 'ExplicaSurf Stella',
     explBlurb:
-      'TCC nota 10 com app live: interpreta swell, vento e maré com IA generativa e explica condições para surfistas em Stella Maris — fundamentado em ocean literacy.',
+      'TCC nota 10, com app publicado como protótipo: interpreta swell, vento e maré com IA generativa e explica condições para surfistas em Stella Maris — fundamentado em ocean literacy.',
     acdhBadge: 'No ar · set/2026 — presente',
     acdhTitle: 'ACDH Eventos',
     acdhBlurb:
@@ -77,7 +77,7 @@ const ui = {
     commercialTitle: 'ExplicaSurf (produto multi-praia)',
     commercialBlurb:
       'Evolução do TCC em Next.js 16 + Supabase para várias praias. MVP avançado — ainda sem produção plena nem calibração total de todos os spots.',
-    commercialNote: 'Projeto separado do Stella live; case completo depois.',
+    commercialNote: 'Projeto separado do protótipo Stella; case completo depois.',
     readCase: 'Ver case',
     visitLive: 'Abrir site',
     readArticle: 'Ler artigo (PDF)',
@@ -153,7 +153,7 @@ const ui = {
     certCta: 'Ver credencial',
     explPageTitle: 'ExplicaSurf Stella',
     explPageLead:
-      'TCC em Ciência da Computação (UNIJORGE), nota 10: aplicação web live que interpreta previsões oceânicas e climáticas e as explica com IA para surfistas em Stella Maris.',
+      'TCC em Ciência da Computação (UNIJORGE), nota 10: aplicação web criada no TCC, que interpreta previsões oceânicas e climáticas e as explica com IA para surfistas em Stella Maris.',
     explProblemTitle: 'Problema',
     explProblem:
       'Plataformas como Surfline e Surfguru entregam números técnicos (swell, período, vento, maré) que iniciantes — e muitos intermediários — não interpretam bem. Isso afeta desempenho e segurança. O trabalho parte de ocean literacy: compreender e aplicar princípios do oceano no dia a dia.',
@@ -179,7 +179,7 @@ const ui = {
     explEval3:
       'Além dos testes de usuário, houve testes funcionais de API/integração e medição de tempo de resposta com cache (ordem de ~1–2 s nas medições documentadas).',
     explNextNote:
-      'A evolução comercial multi-praia (Next.js + Supabase) é outro projeto, ainda em desenvolvimento — não confundir com este case Stella, que está live.',
+      'A evolução comercial multi-praia (Next.js + Supabase) é outro projeto, ainda em desenvolvimento — não confundir com este case Stella, publicado como protótipo durante o TCC.',
     backHome: '← Voltar ao início',
   },
   en: {
@@ -198,7 +198,7 @@ const ui = {
     heroRole: 'Junior full-stack developer',
     heroLocation: 'Salvador, Brazil · remote or on-site/hybrid',
     heroLead:
-      'I ship end-to-end web products: Byla Financeiro in production at an academy, ACDH Eventos — a ticketing platform with online checkout and QR check-in — and ExplicaSurf Stella, a live app that uses AI to explain the ocean to surfers (thesis graded 10/10). Core stack React, Next.js, Node, Python/Flask, and Supabase.',
+      'I ship end-to-end web products: Byla Financeiro in production at an academy, ACDH Eventos — a ticketing platform with online checkout and QR check-in — and ExplicaSurf Stella, an app built for the thesis that uses AI to explain the ocean to surfers (thesis graded 10/10). Core stack React, Next.js, Node, Python/Flask, and Supabase.',
     heroCtaProjects: 'See projects',
     heroCtaContact: 'Get in touch',
     heroCtaCv: 'Download CV',
@@ -217,16 +217,16 @@ const ui = {
     expBullet5: 'Automated backend tests with the Node test runner + Supertest.',
     projectsTitle: 'Projects',
     projectsLead:
-      'Three featured cases — a production product (Byla), a live ticketing platform (ACDH Eventos), and a published thesis with a live app (ExplicaSurf Stella). The multi-spot commercial evolution stays secondary and is still in development.',
+      'Three featured cases — a production product (Byla), a live ticketing platform (ACDH Eventos), and a published thesis with a prototype app (ExplicaSurf Stella). The multi-spot commercial evolution stays secondary and is still in development.',
     bylaBadge: 'Production',
     bylaTitle: 'Byla Financeiro',
     bylaBlurb:
       'Full-stack dashboard for financial and operational management of a cultural academy: students, payments, cash flow, and clear roles for management vs front desk.',
     bylaOutcome: 'Used daily by admin and front-desk staff.',
-    explBadge: 'Thesis · 10/10 · Live',
+    explBadge: 'Thesis · 10/10',
     explTitle: 'ExplicaSurf Stella',
     explBlurb:
-      'Thesis graded 10/10 with a live app: interprets swell, wind, and tide with generative AI and explains conditions for surfers at Stella Maris — grounded in ocean literacy.',
+      'Thesis graded 10/10, with the app published as a prototype: interprets swell, wind, and tide with generative AI and explains conditions for surfers at Stella Maris — grounded in ocean literacy.',
     acdhBadge: 'Live · Sep 2026 — present',
     acdhTitle: 'ACDH Eventos',
     acdhBlurb:
@@ -236,13 +236,13 @@ const ui = {
     commercialTitle: 'ExplicaSurf (multi-spot product)',
     commercialBlurb:
       'Thesis evolution on Next.js 16 + Supabase for multiple beaches. Advanced MVP — not full production yet, and not every spot is fully calibrated.',
-    commercialNote: 'Separate from the live Stella thesis app; fuller case later.',
+    commercialNote: 'Separate from the Stella thesis prototype; fuller case later.',
     readCase: 'Read case',
     visitLive: 'Open live site',
     readArticle: 'Read paper (PDF)',
     aboutTitle: 'About',
     aboutBody:
-      "I'm Levi Davi Tude Silva, from Salvador, and I build software people actually use. Computer Science undergraduate at UNIJORGE (degree expected by the end of the year). At Espaço Byla I maintain the academy's finance panel (React, Node, Supabase). With ExplicaSurf Stella I proposed and shipped a Python/Flask + Gemini solution that translates ocean forecasts for surfers — thesis graded 10/10, with a scientific paper and a live prototype.",
+      "I'm Levi Davi Tude Silva, from Salvador, and I build software people actually use. Computer Science undergraduate at UNIJORGE (degree expected by the end of the year). At Espaço Byla I maintain the academy's finance panel (React, Node, Supabase). With ExplicaSurf Stella I proposed and shipped a Python/Flask + Gemini solution that translates ocean forecasts for surfers — thesis graded 10/10, with a scientific paper and a working prototype.",
     aboutAside:
       'ExplicaSurf thesis defense. Open to full-stack, applied AI, or automation roles.',
     aboutLang: 'English: advanced (C1).',
@@ -312,7 +312,7 @@ const ui = {
     certCta: 'View credential',
     explPageTitle: 'ExplicaSurf Stella',
     explPageLead:
-      'Computer Science thesis (UNIJORGE), graded 10/10: a live web app that interprets ocean/weather forecasts and explains them with AI for surfers at Stella Maris.',
+      'Computer Science thesis (UNIJORGE), graded 10/10: a web app built for the thesis that interprets ocean/weather forecasts and explains them with AI for surfers at Stella Maris.',
     explProblemTitle: 'Problem',
     explProblem:
       'Platforms like Surfline and Surfguru dump technical numbers (swell, period, wind, tide) that beginners — and many intermediates — struggle to read. That affects performance and safety. The work is grounded in ocean literacy: understanding and applying ocean concepts in daily practice.',
@@ -338,7 +338,7 @@ const ui = {
     explEval3:
       'Besides user evaluation, there were functional API/integration tests and documented response times with caching (around ~1–2 s in the recorded measurements).',
     explNextNote:
-      'The multi-spot commercial evolution (Next.js + Supabase) is a separate project still in development — not to be confused with this live Stella case.',
+      'The multi-spot commercial evolution (Next.js + Supabase) is a separate project still in development — not to be confused with this Stella thesis case.',
     backHome: '← Back home',
   },
 } as const;
